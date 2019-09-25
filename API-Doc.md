@@ -1,7 +1,7 @@
 Welcome to the soon-server-side wiki!
 This is a list of supported methods by the library:
 
-Base Url : 18.216.191.23:3000
+Base Url : 18.216.191.23:3000/
 
 |API resource|Lib function name|HTTP method|
 |---|---|---|
@@ -12,3 +12,5 @@ Base Url : 18.216.191.23:3000
 |multi search|api/search/multi/:query/:page|GET|
 |search movies|api/search/multi/:query/:page|GET|
 |search companies|api/search/multi/:query/:page|GET|
+|get details|api/movie/detail/:id|GET|
+|get This Month Movie|api/movie/TMM/:page|GET|
